@@ -1,3 +1,27 @@
 ### Video Reference  
 ![Video Thumbnail](https://github.com/user-attachments/assets/5b04766d-50cd-4c8e-a770-1c6225a8b7f2)  
 > [Intro to Programming & Flowcharts Video Link](https://www.youtube.com/watch?v=WQoB2z67hvY)
+
+---
+
+### Problem Solving Skills  
+The 1st part of programming is not about just writing code and code, it is about solving problems efficiently. Program solving skills are the abilities to identify problems, analyze them and find effective solutions.  
+
+### Structured Problem Solving Approach  
+1. Defining the Problem - Understanding the requirements and constraints of the problem.  
+2. Analyzing Input & Output - Identifying the necessary inputs and expected outputs.
+3. Choosing an Approach – Selecting the best strategy for solving the problem, such as an algorithm or logical steps.
+4. Breaking the Problem into Steps – Dividing the solution into small steps to enhance clarity.
+5. Creating a Flowchart or Pseudocode – Representing the solution visually before implementing it in code.  
+
+---
+
+### Flowchart Basics and Symbols  
+
+|                                    Image                                      |                    Name                 |      Meaning        |
+|-------------------------------------------------------------------------------|-----------------------------------------|---------------------|
+|![Terminator](https://github.com/user-attachments/assets/8d3f730e-17da-4f5c-9449-a9ec7e139ddc)|Terminator (Start/End Box)|Represents the beginning and end of a program|
+|![Input/Output Box](https://github.com/user-attachments/assets/bb7816ab-277a-4edb-b97e-0b8508f71242)|Input/Output Box| Used for data input (e.g., user inputs numbers) and output display.|
+|![Process Box](https://github.com/user-attachments/assets/697eeba3-a68b-4698-bde4-c75aafa947a4)|Process Box| Represents operations like calculations and assignments|
+|![Decision Box](https://github.com/user-attachments/assets/bd666a1f-2887-4f39-90d0-8f6cbad6a883)|Decision Box|Used for conditions and branching decisions (e.g., "If" statements)|
+|![Arrows](https://github.com/user-attachments/assets/45cf088a-38a3-46cd-b2b0-229d63850e53)|Arrows (Flowlines)|Indicate the logical flow of execution|
