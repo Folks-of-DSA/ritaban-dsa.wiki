@@ -19,7 +19,7 @@ The 1st part of programming is not about just writing code and code, it is about
 ### Flowchart Basics and Symbols  
 
 |                                    Image                                      |                    Name                 |      Meaning        |
-|-------------------------------------------------------------------------------|-----------------------------------------|---------------------|
+|:-------------------------------------------------------------------------------:|:-----------------------------------------:|:---------------------:|
 |![Terminator](https://github.com/user-attachments/assets/8d3f730e-17da-4f5c-9449-a9ec7e139ddc)|Terminator (Start/End Box)|Represents the beginning and end of a program|
 |![Input/Output Box](https://github.com/user-attachments/assets/bb7816ab-277a-4edb-b97e-0b8508f71242)|Input/Output Box| Used for data input (e.g., user inputs numbers) and output display.|
 |![Process Box](https://github.com/user-attachments/assets/697eeba3-a68b-4698-bde4-c75aafa947a4)|Process Box| Represents operations like calculations and assignments|
