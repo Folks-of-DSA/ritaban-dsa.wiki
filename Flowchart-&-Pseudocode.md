@@ -25,3 +25,19 @@ The 1st part of programming is not about just writing code and code, it is about
 |![Process Box](https://github.com/user-attachments/assets/697eeba3-a68b-4698-bde4-c75aafa947a4)|Process Box| Represents operations like calculations and assignments|
 |![Decision Box](https://github.com/user-attachments/assets/bd666a1f-2887-4f39-90d0-8f6cbad6a883)|Decision Box|Used for conditions and branching decisions (e.g., "If" statements)|
 |![Arrows](https://github.com/user-attachments/assets/45cf088a-38a3-46cd-b2b0-229d63850e53)|Arrows (Flowlines)|Indicate the logical flow of execution|
+
+---
+
+### What is Pseudocode ?  
+
+It is the way of representing logic.  
+
+Example:--  
+
+```bash
+# Sum of 2 numbers
+→ read 2 no., a & b  
+→ sum = a + b  
+→ print sum  
+```
+
