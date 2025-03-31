@@ -41,3 +41,9 @@ Example:--
 → print sum  
 ```
 
+### Flowchart Examples  
+- Sum of 2 numbers
+- Calculate Simple Interest (S.I)
+- Average of 3 numbers
+- Print "Yes" or "No" based on whether a<b
+- 
