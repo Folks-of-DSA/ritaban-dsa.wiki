@@ -42,7 +42,7 @@ Example:--
 ```
 
 ### Flowchart Examples  
-- Sum of 2 numbers
+- [Sum of 2 numbers](https://github.com/user-attachments/assets/e7368f7d-5744-4b3d-80b0-52de85f84094)
 - Calculate Simple Interest (S.I)
 - Average of 3 numbers
 - Print "Yes" or "No" based on whether a < b
