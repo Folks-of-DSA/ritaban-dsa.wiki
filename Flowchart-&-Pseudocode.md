@@ -45,5 +45,15 @@ Example:--
 - Sum of 2 numbers
 - Calculate Simple Interest (S.I)
 - Average of 3 numbers
-- Print "Yes" or "No" based on whether a<b
-- 
+- Print "Yes" or "No" based on whether a < b
+- Print Odd or Even
+- Print if number is +ve or -ve or 0
+- Triangle valid or not
+- If number is less than n
+- Print even numbers from 1 to n
+- Print odd numbers from 1 to n
+- Print sum of numbers 1 to n
+- Find factorial of n
+- Check if a number is prime or not  
+
+---
