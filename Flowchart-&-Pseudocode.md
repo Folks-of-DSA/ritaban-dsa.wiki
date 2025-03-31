@@ -43,12 +43,12 @@ Example:--
 
 ### Flowchart Examples  
 - [Sum of 2 numbers](https://github.com/user-attachments/assets/e7368f7d-5744-4b3d-80b0-52de85f84094)
-- Calculate Simple Interest (S.I)
-- Average of 3 numbers
-- Print "Yes" or "No" based on whether a < b
-- Print Odd or Even
-- Print if number is +ve or -ve or 0
-- Triangle valid or not
+- [Calculate Simple Interest (S.I)](https://github.com/user-attachments/assets/a686c22c-d3f9-45b2-a6fc-a5f8434c5fd5)
+- [Average of 3 numbers](https://github.com/user-attachments/assets/70844013-6e6b-420c-9e06-d0b1ed3c7464)
+- [Print "Yes" or "No" based on whether a < b](https://github.com/user-attachments/assets/1eda085e-d004-4e96-b3f1-f2069757646b)
+- [Print Odd or Even](https://github.com/user-attachments/assets/64d77536-f701-4ce9-aa39-39bb6fd3f04f)
+- [Print if number is +ve or -ve or 0](https://github.com/user-attachments/assets/6e35ebba-3f06-479b-9afd-899ef6d7074c)
+- [Triangle valid or not](https://github.com/user-attachments/assets/634a5d29-3a2b-465c-9a10-1422a136457b)
 - If number is less than n
 - Print even numbers from 1 to n
 - Print odd numbers from 1 to n
