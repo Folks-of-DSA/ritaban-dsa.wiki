@@ -49,11 +49,11 @@ Example:--
 - [Print Odd or Even](https://github.com/user-attachments/assets/64d77536-f701-4ce9-aa39-39bb6fd3f04f)
 - [Print if number is +ve or -ve or 0](https://github.com/user-attachments/assets/6e35ebba-3f06-479b-9afd-899ef6d7074c)
 - [Triangle valid or not](https://github.com/user-attachments/assets/634a5d29-3a2b-465c-9a10-1422a136457b)
-- If number is less than n
-- Print even numbers from 1 to n
-- Print odd numbers from 1 to n
-- Print sum of numbers 1 to n
-- Find factorial of n
-- Check if a number is prime or not  
+- [If number is less than equal to n](https://github.com/user-attachments/assets/fc122bed-438b-4ea4-a33e-5def694a7695)
+- [Print even numbers from 1 to n](https://github.com/user-attachments/assets/710f79a5-cfcd-46ed-86b0-a95d52ef5d8e)
+- [Print odd numbers from 1 to n](https://github.com/user-attachments/assets/864eac9a-237d-4b85-a0ab-120279525dd4)
+- [Print sum of numbers 1 to n](https://github.com/user-attachments/assets/7e251603-4e66-4bc6-a0da-1838583744fc)
+- [Find factorial of n](https://github.com/user-attachments/assets/bb51f23d-7c5e-4705-8e75-c65ecd15b5e6)
+- [Check if a number is prime or not](https://github.com/user-attachments/assets/a2e7c40f-25c9-466f-b462-8f9dcc0d409d)  
 
 ---
